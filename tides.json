@@ -1,5 +1,5 @@
 {
-  "generatedAt": 1796157994,
+  "generatedAt": 1796391931,
   "source": "rapidapi:tides",
   "spots": [
     {
@@ -13,66 +13,11 @@
         "unit": "km"
       },
       "unit": "m",
-      "fetchedAt": 1796157990,
+      "fetchedAt": 1796391928,
       "extremes": [
         {
-          "state": "LOW",
-          "timestamp": 1796158063,
-          "height": -0.095
-        },
-        {
           "state": "HIGH",
-          "timestamp": 1796178308,
-          "height": 0.04
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796198887,
-          "height": -0.089
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796223226,
-          "height": 0.132
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796248226,
-          "height": -0.105
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796269405,
-          "height": 0.057
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796290103,
-          "height": -0.077
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796313188,
-          "height": 0.126
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796337599,
-          "height": -0.117
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796359676,
-          "height": 0.082
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796380662,
-          "height": -0.073
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796402762,
+          "timestamp": 1796402761,
           "height": 0.122
         },
         {
@@ -152,850 +97,900 @@
         },
         {
           "state": "HIGH",
-          "timestamp": 1796758135,
+          "timestamp": 1796758139,
           "height": 0.113
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796779599,
+          "height": -0.147
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796803999,
+          "height": 0.172
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796825573,
+          "height": -0.081
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796846527,
+          "height": 0.108
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796867904,
+          "height": -0.149
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796892450,
+          "height": 0.173
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796914062,
+          "height": -0.078
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796934824,
+          "height": 0.102
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796956281,
+          "height": -0.15
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796980928,
+          "height": 0.169
         }
       ],
       "heights": [
         {
           "state": "RISING",
-          "timestamp": 1796157989,
-          "height": -0.095
+          "timestamp": 1796391927,
+          "height": 0.021
         },
         {
           "state": "RISING",
-          "timestamp": 1796161589,
-          "height": -0.085
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796165189,
-          "height": -0.058
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796168789,
-          "height": -0.022
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796172389,
-          "height": 0.013
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796175989,
-          "height": 0.036
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796179589,
-          "height": 0.039
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796183189,
-          "height": 0.022
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796186789,
-          "height": -0.009
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796190389,
-          "height": -0.044
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796193989,
-          "height": -0.073
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796197589,
-          "height": -0.088
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796201189,
-          "height": -0.085
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796204789,
-          "height": -0.064
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796208389,
-          "height": -0.024
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796211989,
-          "height": 0.026
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796215589,
-          "height": 0.077
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796219189,
-          "height": 0.116
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796222789,
-          "height": 0.132
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796226389,
-          "height": 0.122
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796229989,
-          "height": 0.088
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796233589,
-          "height": 0.038
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796237189,
-          "height": -0.015
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796240789,
-          "height": -0.061
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796244389,
-          "height": -0.093
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796247989,
-          "height": -0.105
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796251589,
-          "height": -0.096
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796255189,
-          "height": -0.067
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796258789,
-          "height": -0.025
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796262389,
-          "height": 0.016
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796265989,
-          "height": 0.047
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796269589,
-          "height": 0.057
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796273189,
-          "height": 0.045
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796276789,
-          "height": 0.016
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796280389,
-          "height": -0.02
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796283989,
-          "height": -0.052
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796287589,
-          "height": -0.073
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796291189,
-          "height": -0.076
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796294789,
-          "height": -0.06
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796298389,
-          "height": -0.026
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796301989,
-          "height": 0.022
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796305589,
-          "height": 0.071
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796309189,
-          "height": 0.109
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796312789,
-          "height": 0.126
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796316389,
-          "height": 0.115
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796319989,
-          "height": 0.079
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796323589,
-          "height": 0.027
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796327189,
-          "height": -0.028
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796330789,
-          "height": -0.076
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796334389,
-          "height": -0.107
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796337989,
-          "height": -0.116
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796341589,
-          "height": -0.102
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796345189,
-          "height": -0.066
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796348789,
-          "height": -0.017
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796352389,
-          "height": 0.033
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796355989,
-          "height": 0.069
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796359589,
-          "height": 0.082
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796363189,
+          "timestamp": 1796395527,
           "height": 0.07
         },
         {
-          "state": "FALLING",
-          "timestamp": 1796366789,
-          "height": 0.039
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796370389,
-          "height": -0.002
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796373989,
-          "height": -0.04
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796377589,
-          "height": -0.066
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796381189,
-          "height": -0.073
+          "state": "RISING",
+          "timestamp": 1796399127,
+          "height": 0.107
         },
         {
           "state": "RISING",
-          "timestamp": 1796384789,
-          "height": -0.059
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796388389,
-          "height": -0.025
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796391989,
-          "height": 0.022
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796395589,
-          "height": 0.071
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796399189,
-          "height": 0.108
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796402789,
+          "timestamp": 1796402727,
           "height": 0.122
         },
         {
           "state": "FALLING",
-          "timestamp": 1796406389,
+          "timestamp": 1796406327,
           "height": 0.107
         },
         {
           "state": "FALLING",
-          "timestamp": 1796409989,
-          "height": 0.066
+          "timestamp": 1796409927,
+          "height": 0.067
         },
         {
           "state": "FALLING",
-          "timestamp": 1796413589,
-          "height": 0.009
+          "timestamp": 1796413527,
+          "height": 0.01
         },
         {
           "state": "FALLING",
-          "timestamp": 1796417189,
-          "height": -0.049
+          "timestamp": 1796417127,
+          "height": -0.048
         },
         {
           "state": "FALLING",
-          "timestamp": 1796420789,
+          "timestamp": 1796420727,
           "height": -0.095
         },
         {
           "state": "FALLING",
-          "timestamp": 1796424389,
+          "timestamp": 1796424327,
           "height": -0.122
         },
         {
           "state": "FALLING",
-          "timestamp": 1796427989,
+          "timestamp": 1796427927,
           "height": -0.124
         },
         {
           "state": "RISING",
-          "timestamp": 1796431589,
-          "height": -0.099
+          "timestamp": 1796431527,
+          "height": -0.1
         },
         {
           "state": "RISING",
-          "timestamp": 1796435189,
-          "height": -0.053
+          "timestamp": 1796435127,
+          "height": -0.054
         },
         {
           "state": "RISING",
-          "timestamp": 1796438789,
-          "height": 0.004
+          "timestamp": 1796438727,
+          "height": 0.003
         },
         {
           "state": "RISING",
-          "timestamp": 1796442389,
+          "timestamp": 1796442327,
           "height": 0.059
         },
         {
           "state": "RISING",
-          "timestamp": 1796445989,
-          "height": 0.098
+          "timestamp": 1796445927,
+          "height": 0.097
         },
         {
           "state": "RISING",
-          "timestamp": 1796449589,
+          "timestamp": 1796449527,
           "height": 0.109
         },
         {
           "state": "FALLING",
-          "timestamp": 1796453189,
-          "height": 0.092
+          "timestamp": 1796453127,
+          "height": 0.093
         },
         {
           "state": "FALLING",
-          "timestamp": 1796456789,
-          "height": 0.053
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796460389,
-          "height": 0.004
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796463989,
-          "height": -0.039
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796467589,
-          "height": -0.066
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796471189,
-          "height": -0.073
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796474789,
-          "height": -0.057
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796478389,
-          "height": -0.021
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796481989,
-          "height": 0.027
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796485589,
-          "height": 0.076
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796489189,
-          "height": 0.11
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796492789,
-          "height": 0.118
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796496389,
-          "height": 0.096
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796499989,
-          "height": 0.047
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796503589,
-          "height": -0.015
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796507189,
-          "height": -0.074
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796510789,
-          "height": -0.116
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796514389,
-          "height": -0.134
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796517989,
-          "height": -0.123
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796521589,
-          "height": -0.087
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796525189,
-          "height": -0.03
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796528789,
-          "height": 0.034
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796532389,
-          "height": 0.092
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796535989,
-          "height": 0.127
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796539589,
-          "height": 0.132
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796543189,
-          "height": 0.104
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796546789,
+          "timestamp": 1796456727,
           "height": 0.054
         },
         {
           "state": "FALLING",
-          "timestamp": 1796550389,
-          "height": -0.001
+          "timestamp": 1796460327,
+          "height": 0.005
         },
         {
           "state": "FALLING",
-          "timestamp": 1796553989,
+          "timestamp": 1796463927,
+          "height": -0.038
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796467527,
+          "height": -0.066
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796471127,
+          "height": -0.073
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796474727,
+          "height": -0.058
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796478327,
+          "height": -0.022
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796481927,
+          "height": 0.026
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796485527,
+          "height": 0.075
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796489127,
+          "height": 0.109
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796492727,
+          "height": 0.118
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796496327,
+          "height": 0.096
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796499927,
+          "height": 0.048
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796503527,
+          "height": -0.014
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796507127,
+          "height": -0.073
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796510727,
+          "height": -0.116
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796514327,
+          "height": -0.133
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796517927,
+          "height": -0.124
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796521527,
+          "height": -0.087
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796525127,
+          "height": -0.031
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796528727,
+          "height": 0.033
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796532327,
+          "height": 0.091
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796535927,
+          "height": 0.127
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796539527,
+          "height": 0.132
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796543127,
+          "height": 0.105
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796546727,
+          "height": 0.055
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796550327,
+          "height": -0.0
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796553927,
           "height": -0.046
         },
         {
           "state": "FALLING",
-          "timestamp": 1796557589,
+          "timestamp": 1796557527,
           "height": -0.072
         },
         {
           "state": "RISING",
-          "timestamp": 1796561189,
+          "timestamp": 1796561127,
           "height": -0.074
         },
         {
           "state": "RISING",
-          "timestamp": 1796564789,
-          "height": -0.052
+          "timestamp": 1796564727,
+          "height": -0.053
         },
         {
           "state": "RISING",
-          "timestamp": 1796568389,
-          "height": -0.012
+          "timestamp": 1796568327,
+          "height": -0.013
         },
         {
           "state": "RISING",
-          "timestamp": 1796571989,
-          "height": 0.038
+          "timestamp": 1796571927,
+          "height": 0.037
         },
         {
           "state": "RISING",
-          "timestamp": 1796575589,
-          "height": 0.085
+          "timestamp": 1796575527,
+          "height": 0.084
         },
         {
           "state": "RISING",
-          "timestamp": 1796579189,
+          "timestamp": 1796579127,
           "height": 0.113
         },
         {
           "state": "FALLING",
-          "timestamp": 1796582789,
-          "height": 0.112
+          "timestamp": 1796582727,
+          "height": 0.113
         },
         {
           "state": "FALLING",
-          "timestamp": 1796586389,
-          "height": 0.079
+          "timestamp": 1796586327,
+          "height": 0.08
         },
         {
           "state": "FALLING",
-          "timestamp": 1796589989,
-          "height": 0.021
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796593589,
-          "height": -0.045
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796597189,
-          "height": -0.1
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796600789,
-          "height": -0.133
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796604389,
-          "height": -0.138
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796607989,
-          "height": -0.114
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796611589,
-          "height": -0.065
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796615189,
-          "height": 0.001
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796618789,
-          "height": 0.069
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796622389,
-          "height": 0.124
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796625989,
-          "height": 0.152
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796629589,
-          "height": 0.143
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796633189,
-          "height": 0.103
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796636789,
-          "height": 0.043
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796640389,
-          "height": -0.016
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796643989,
-          "height": -0.059
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796647589,
-          "height": -0.078
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796651189,
-          "height": -0.072
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796654789,
-          "height": -0.043
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796658389,
-          "height": 0.002
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796661989,
-          "height": 0.053
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796665589,
-          "height": 0.095
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796669189,
-          "height": 0.115
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796672789,
-          "height": 0.102
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796676389,
-          "height": 0.056
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796679989,
-          "height": -0.009
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796683589,
-          "height": -0.075
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796687189,
-          "height": -0.123
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796690789,
-          "height": -0.144
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796694389,
-          "height": -0.133
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796697989,
-          "height": -0.095
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796701589,
-          "height": -0.035
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796705189,
-          "height": 0.036
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796708789,
-          "height": 0.104
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796712389,
-          "height": 0.151
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796715989,
-          "height": 0.165
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796719589,
-          "height": 0.142
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796723189,
-          "height": 0.089
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796726789,
+          "timestamp": 1796589927,
           "height": 0.023
         },
         {
           "state": "FALLING",
-          "timestamp": 1796730389,
-          "height": -0.035
+          "timestamp": 1796593527,
+          "height": -0.043
         },
         {
           "state": "FALLING",
-          "timestamp": 1796733989,
-          "height": -0.071
+          "timestamp": 1796597127,
+          "height": -0.1
         },
         {
           "state": "FALLING",
-          "timestamp": 1796737589,
+          "timestamp": 1796600727,
+          "height": -0.133
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796604327,
+          "height": -0.138
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796607927,
+          "height": -0.114
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796611527,
+          "height": -0.066
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796615127,
+          "height": -0.001
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796618727,
+          "height": 0.068
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796622327,
+          "height": 0.123
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796625927,
+          "height": 0.151
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796629527,
+          "height": 0.144
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796633127,
+          "height": 0.104
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796636727,
+          "height": 0.044
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796640327,
+          "height": -0.015
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796643927,
+          "height": -0.058
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796647527,
+          "height": -0.078
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796651127,
+          "height": -0.072
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796654727,
+          "height": -0.044
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796658327,
+          "height": 0.001
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796661927,
+          "height": 0.052
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796665527,
+          "height": 0.095
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796669127,
+          "height": 0.115
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796672727,
+          "height": 0.102
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796676327,
+          "height": 0.057
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796679927,
+          "height": -0.008
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796683527,
+          "height": -0.074
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796687127,
+          "height": -0.123
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796690727,
+          "height": -0.144
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796694327,
+          "height": -0.134
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796697927,
+          "height": -0.096
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796701527,
+          "height": -0.036
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796705127,
+          "height": 0.035
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796708727,
+          "height": 0.103
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796712327,
+          "height": 0.151
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796715927,
+          "height": 0.165
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796719527,
+          "height": 0.142
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796723127,
+          "height": 0.09
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796726727,
+          "height": 0.024
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796730327,
+          "height": -0.034
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796733927,
+          "height": -0.07
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796737527,
           "height": -0.08
         },
         {
           "state": "RISING",
-          "timestamp": 1796741189,
-          "height": -0.064
+          "timestamp": 1796741127,
+          "height": -0.065
         },
         {
           "state": "RISING",
-          "timestamp": 1796744789,
-          "height": -0.028
+          "timestamp": 1796744727,
+          "height": -0.029
         },
         {
           "state": "RISING",
-          "timestamp": 1796748389,
+          "timestamp": 1796748327,
           "height": 0.02
         },
         {
           "state": "RISING",
-          "timestamp": 1796751989,
+          "timestamp": 1796751927,
           "height": 0.069
         },
         {
           "state": "RISING",
-          "timestamp": 1796755589,
+          "timestamp": 1796755527,
           "height": 0.104
         },
         {
           "state": "RISING",
-          "timestamp": 1796759189,
+          "timestamp": 1796759127,
           "height": 0.111
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796762727,
+          "height": 0.084
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796766327,
+          "height": 0.029
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796769927,
+          "height": -0.041
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796773527,
+          "height": -0.102
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796777127,
+          "height": -0.14
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796780727,
+          "height": -0.146
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796784327,
+          "height": -0.121
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796787927,
+          "height": -0.071
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796791527,
+          "height": -0.003
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796795127,
+          "height": 0.07
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796798727,
+          "height": 0.132
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796802327,
+          "height": 0.168
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796805927,
+          "height": 0.166
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796809527,
+          "height": 0.129
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796813127,
+          "height": 0.067
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796816727,
+          "height": 0.0
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796820327,
+          "height": -0.051
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796823927,
+          "height": -0.078
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796827527,
+          "height": -0.077
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796831127,
+          "height": -0.052
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796834727,
+          "height": -0.01
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796838327,
+          "height": 0.04
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796841927,
+          "height": 0.084
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796845527,
+          "height": 0.107
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796849127,
+          "height": 0.099
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796852727,
+          "height": 0.059
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796856327,
+          "height": -0.004
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796859927,
+          "height": -0.072
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796863527,
+          "height": -0.125
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796867127,
+          "height": -0.149
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796870727,
+          "height": -0.14
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796874327,
+          "height": -0.101
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796877927,
+          "height": -0.041
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796881527,
+          "height": 0.031
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796885127,
+          "height": 0.101
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796888727,
+          "height": 0.153
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796892327,
+          "height": 0.173
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796895927,
+          "height": 0.155
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796899527,
+          "height": 0.106
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796903127,
+          "height": 0.04
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796906727,
+          "height": -0.022
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796910327,
+          "height": -0.064
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796913927,
+          "height": -0.078
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796917527,
+          "height": -0.067
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796921127,
+          "height": -0.034
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796924727,
+          "height": 0.011
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796928327,
+          "height": 0.058
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796931927,
+          "height": 0.092
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796935527,
+          "height": 0.101
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796939127,
+          "height": 0.079
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796942727,
+          "height": 0.028
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796946327,
+          "height": -0.038
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796949927,
+          "height": -0.1
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796953527,
+          "height": -0.14
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796957127,
+          "height": -0.149
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796960727,
+          "height": -0.126
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796964327,
+          "height": -0.076
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796967927,
+          "height": -0.01
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796971527,
+          "height": 0.062
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796975127,
+          "height": 0.124
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796978727,
+          "height": 0.162
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796982327,
+          "height": 0.166
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796985927,
+          "height": 0.135
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796989527,
+          "height": 0.08
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796993127,
+          "height": 0.016
         }
       ],
       "copyright": "©2019 API Hood. Generated using AVISO+ Products.",
@@ -1012,63 +1007,8 @@
         "unit": "km"
       },
       "unit": "m",
-      "fetchedAt": 1796157992,
+      "fetchedAt": 1796391929,
       "extremes": [
-        {
-          "state": "LOW",
-          "timestamp": 1796158169,
-          "height": -0.095
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796178403,
-          "height": 0.041
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796199012,
-          "height": -0.09
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796223349,
-          "height": 0.134
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796248353,
-          "height": -0.106
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796269501,
-          "height": 0.057
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796290220,
-          "height": -0.078
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796313303,
-          "height": 0.128
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796337734,
-          "height": -0.118
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796359769,
-          "height": 0.083
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796380765,
-          "height": -0.074
-        },
         {
           "state": "HIGH",
           "timestamp": 1796402867,
@@ -1081,7 +1021,7 @@
         },
         {
           "state": "HIGH",
-          "timestamp": 1796449294,
+          "timestamp": 1796449295,
           "height": 0.11
         },
         {
@@ -1148,848 +1088,903 @@
           "state": "LOW",
           "timestamp": 1796737148,
           "height": -0.081
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796758227,
+          "height": 0.114
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796779724,
+          "height": -0.149
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796804095,
+          "height": 0.172
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796825620,
+          "height": -0.081
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796846614,
+          "height": 0.11
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796868021,
+          "height": -0.151
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796892546,
+          "height": 0.172
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796914098,
+          "height": -0.079
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796934909,
+          "height": 0.103
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796956392,
+          "height": -0.151
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796981024,
+          "height": 0.168
         }
       ],
       "heights": [
         {
           "state": "RISING",
-          "timestamp": 1796157991,
-          "height": -0.095
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796161591,
-          "height": -0.086
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796165191,
-          "height": -0.059
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796168791,
-          "height": -0.023
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796172391,
-          "height": 0.013
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796175991,
-          "height": 0.036
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796179591,
-          "height": 0.04
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796183191,
-          "height": 0.023
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796186791,
-          "height": -0.008
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796190391,
-          "height": -0.043
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796193991,
-          "height": -0.073
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796197591,
-          "height": -0.088
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796201191,
-          "height": -0.086
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796204791,
-          "height": -0.065
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796208391,
-          "height": -0.026
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796211991,
-          "height": 0.024
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796215591,
-          "height": 0.076
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796219191,
-          "height": 0.116
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796222791,
-          "height": 0.133
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796226391,
-          "height": 0.124
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796229991,
-          "height": 0.09
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796233591,
-          "height": 0.04
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796237191,
-          "height": -0.014
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796240791,
-          "height": -0.06
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796244391,
-          "height": -0.093
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796247991,
-          "height": -0.106
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796251591,
-          "height": -0.097
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796255191,
-          "height": -0.068
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796258791,
-          "height": -0.027
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796262391,
-          "height": 0.016
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796265991,
-          "height": 0.047
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796269591,
-          "height": 0.057
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796273191,
-          "height": 0.046
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796276791,
-          "height": 0.017
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796280391,
-          "height": -0.019
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796283991,
-          "height": -0.052
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796287591,
-          "height": -0.073
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796291191,
-          "height": -0.077
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796294791,
-          "height": -0.062
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796298391,
-          "height": -0.027
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796301991,
+          "timestamp": 1796391929,
           "height": 0.02
         },
         {
           "state": "RISING",
-          "timestamp": 1796305591,
+          "timestamp": 1796395529,
           "height": 0.07
         },
         {
           "state": "RISING",
-          "timestamp": 1796309191,
-          "height": 0.11
+          "timestamp": 1796399129,
+          "height": 0.108
         },
         {
           "state": "RISING",
-          "timestamp": 1796312791,
-          "height": 0.127
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796316391,
-          "height": 0.117
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796319991,
-          "height": 0.082
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796323591,
-          "height": 0.029
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796327191,
-          "height": -0.027
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796330791,
-          "height": -0.075
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796334391,
-          "height": -0.107
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796337991,
-          "height": -0.118
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796341591,
-          "height": -0.104
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796345191,
-          "height": -0.068
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796348791,
-          "height": -0.019
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796352391,
-          "height": 0.031
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796355991,
-          "height": 0.068
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796359591,
-          "height": 0.083
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796363191,
-          "height": 0.071
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796366791,
-          "height": 0.04
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796370391,
-          "height": -0.002
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796373991,
-          "height": -0.04
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796377591,
-          "height": -0.066
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796381191,
-          "height": -0.074
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796384791,
-          "height": -0.06
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796388391,
-          "height": -0.027
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796391991,
-          "height": 0.021
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796395591,
-          "height": 0.07
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796399191,
-          "height": 0.109
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796402791,
+          "timestamp": 1796402729,
           "height": 0.124
         },
         {
           "state": "FALLING",
-          "timestamp": 1796406391,
-          "height": 0.109
+          "timestamp": 1796406329,
+          "height": 0.11
         },
         {
           "state": "FALLING",
-          "timestamp": 1796409991,
-          "height": 0.068
+          "timestamp": 1796409929,
+          "height": 0.069
         },
         {
           "state": "FALLING",
-          "timestamp": 1796413591,
-          "height": 0.011
+          "timestamp": 1796413529,
+          "height": 0.012
         },
         {
           "state": "FALLING",
-          "timestamp": 1796417191,
-          "height": -0.048
+          "timestamp": 1796417129,
+          "height": -0.047
         },
         {
           "state": "FALLING",
-          "timestamp": 1796420791,
+          "timestamp": 1796420729,
           "height": -0.095
         },
         {
           "state": "FALLING",
-          "timestamp": 1796424391,
+          "timestamp": 1796424329,
           "height": -0.123
         },
         {
           "state": "FALLING",
-          "timestamp": 1796427991,
+          "timestamp": 1796427929,
           "height": -0.126
         },
         {
           "state": "RISING",
-          "timestamp": 1796431591,
-          "height": -0.102
+          "timestamp": 1796431529,
+          "height": -0.103
         },
         {
           "state": "RISING",
-          "timestamp": 1796435191,
-          "height": -0.056
+          "timestamp": 1796435129,
+          "height": -0.057
         },
         {
           "state": "RISING",
-          "timestamp": 1796438791,
-          "height": 0.002
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796442391,
-          "height": 0.058
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796445991,
-          "height": 0.097
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796449591,
-          "height": 0.11
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796453191,
-          "height": 0.093
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796456791,
-          "height": 0.054
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796460391,
-          "height": 0.005
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796463991,
-          "height": -0.038
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796467591,
-          "height": -0.067
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796471191,
-          "height": -0.074
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796474791,
-          "height": -0.058
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796478391,
-          "height": -0.022
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796481991,
-          "height": 0.026
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796485591,
-          "height": 0.076
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796489191,
-          "height": 0.111
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796492791,
-          "height": 0.12
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796496391,
-          "height": 0.098
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796499991,
-          "height": 0.049
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796503591,
-          "height": -0.014
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796507191,
-          "height": -0.074
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796510791,
-          "height": -0.117
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796514391,
-          "height": -0.135
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796517991,
-          "height": -0.126
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796521591,
-          "height": -0.09
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796525191,
-          "height": -0.034
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796528791,
-          "height": 0.031
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796532391,
-          "height": 0.09
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796535991,
-          "height": 0.127
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796539591,
-          "height": 0.132
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796543191,
-          "height": 0.105
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796546791,
-          "height": 0.055
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796550391,
-          "height": -0.0
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796553991,
-          "height": -0.046
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796557591,
-          "height": -0.072
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796561191,
-          "height": -0.075
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796564791,
-          "height": -0.054
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796568391,
-          "height": -0.013
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796571991,
-          "height": 0.037
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796575591,
-          "height": 0.085
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796579191,
-          "height": 0.115
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796582791,
-          "height": 0.115
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796586391,
-          "height": 0.082
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796589991,
-          "height": 0.023
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796593591,
-          "height": -0.044
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796597191,
-          "height": -0.101
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796600791,
-          "height": -0.135
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796604391,
-          "height": -0.14
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796607991,
-          "height": -0.117
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796611591,
-          "height": -0.068
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796615191,
-          "height": -0.003
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796618791,
-          "height": 0.066
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796622391,
-          "height": 0.123
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796625991,
-          "height": 0.151
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796629591,
-          "height": 0.144
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796633191,
-          "height": 0.104
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796636791,
-          "height": 0.044
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796640391,
-          "height": -0.015
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796643991,
-          "height": -0.059
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796647591,
-          "height": -0.078
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796651191,
-          "height": -0.073
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796654791,
-          "height": -0.044
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796658391,
+          "timestamp": 1796438729,
           "height": 0.001
         },
         {
           "state": "RISING",
-          "timestamp": 1796661991,
-          "height": 0.052
+          "timestamp": 1796442329,
+          "height": 0.057
         },
         {
           "state": "RISING",
-          "timestamp": 1796665591,
-          "height": 0.096
+          "timestamp": 1796445929,
+          "height": 0.097
         },
         {
           "state": "RISING",
-          "timestamp": 1796669191,
-          "height": 0.117
+          "timestamp": 1796449529,
+          "height": 0.11
         },
         {
           "state": "FALLING",
-          "timestamp": 1796672791,
-          "height": 0.104
+          "timestamp": 1796453129,
+          "height": 0.094
         },
         {
           "state": "FALLING",
-          "timestamp": 1796676391,
-          "height": 0.059
+          "timestamp": 1796456729,
+          "height": 0.055
         },
         {
           "state": "FALLING",
-          "timestamp": 1796679991,
-          "height": -0.007
+          "timestamp": 1796460329,
+          "height": 0.006
         },
         {
           "state": "FALLING",
-          "timestamp": 1796683591,
-          "height": -0.075
+          "timestamp": 1796463929,
+          "height": -0.038
         },
         {
           "state": "FALLING",
-          "timestamp": 1796687191,
-          "height": -0.124
+          "timestamp": 1796467529,
+          "height": -0.066
         },
         {
           "state": "FALLING",
-          "timestamp": 1796690791,
-          "height": -0.146
+          "timestamp": 1796471129,
+          "height": -0.074
         },
         {
           "state": "RISING",
-          "timestamp": 1796694391,
-          "height": -0.136
+          "timestamp": 1796474729,
+          "height": -0.059
         },
         {
           "state": "RISING",
-          "timestamp": 1796697991,
-          "height": -0.099
+          "timestamp": 1796478329,
+          "height": -0.023
         },
         {
           "state": "RISING",
-          "timestamp": 1796701591,
-          "height": -0.039
+          "timestamp": 1796481929,
+          "height": 0.025
         },
         {
           "state": "RISING",
-          "timestamp": 1796705191,
-          "height": 0.032
+          "timestamp": 1796485529,
+          "height": 0.075
         },
         {
           "state": "RISING",
-          "timestamp": 1796708791,
-          "height": 0.101
+          "timestamp": 1796489129,
+          "height": 0.111
         },
         {
           "state": "RISING",
-          "timestamp": 1796712391,
-          "height": 0.15
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796715991,
-          "height": 0.165
+          "timestamp": 1796492729,
+          "height": 0.12
         },
         {
           "state": "FALLING",
-          "timestamp": 1796719591,
-          "height": 0.142
+          "timestamp": 1796496329,
+          "height": 0.099
         },
         {
           "state": "FALLING",
-          "timestamp": 1796723191,
+          "timestamp": 1796499929,
+          "height": 0.05
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796503529,
+          "height": -0.013
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796507129,
+          "height": -0.073
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796510729,
+          "height": -0.116
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796514329,
+          "height": -0.135
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796517929,
+          "height": -0.126
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796521529,
+          "height": -0.091
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796525129,
+          "height": -0.035
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796528729,
+          "height": 0.03
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796532329,
           "height": 0.089
         },
         {
+          "state": "RISING",
+          "timestamp": 1796535929,
+          "height": 0.127
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796539529,
+          "height": 0.132
+        },
+        {
           "state": "FALLING",
-          "timestamp": 1796726791,
+          "timestamp": 1796543129,
+          "height": 0.106
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796546729,
+          "height": 0.056
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796550329,
+          "height": 0.001
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796553929,
+          "height": -0.045
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796557529,
+          "height": -0.072
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796561129,
+          "height": -0.075
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796564729,
+          "height": -0.054
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796568329,
+          "height": -0.014
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796571929,
+          "height": 0.036
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796575529,
+          "height": 0.084
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796579129,
+          "height": 0.114
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796582729,
+          "height": 0.115
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796586329,
+          "height": 0.082
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796589929,
           "height": 0.024
         },
         {
           "state": "FALLING",
-          "timestamp": 1796730391,
+          "timestamp": 1796593529,
+          "height": -0.042
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796597129,
+          "height": -0.1
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796600729,
+          "height": -0.134
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796604329,
+          "height": -0.14
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796607929,
+          "height": -0.118
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796611529,
+          "height": -0.069
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796615129,
+          "height": -0.004
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796618729,
+          "height": 0.065
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796622329,
+          "height": 0.122
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796625929,
+          "height": 0.151
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796629529,
+          "height": 0.144
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796633129,
+          "height": 0.104
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796636729,
+          "height": 0.045
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796640329,
+          "height": -0.014
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796643929,
+          "height": -0.058
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796647529,
+          "height": -0.078
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796651129,
+          "height": -0.073
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796654729,
+          "height": -0.045
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796658329,
+          "height": 0.0
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796661929,
+          "height": 0.052
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796665529,
+          "height": 0.095
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796669129,
+          "height": 0.116
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796672729,
+          "height": 0.104
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796676329,
+          "height": 0.06
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796679929,
+          "height": -0.006
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796683529,
+          "height": -0.073
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796687129,
+          "height": -0.124
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796690729,
+          "height": -0.146
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796694329,
+          "height": -0.137
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796697929,
+          "height": -0.1
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796701529,
+          "height": -0.04
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796705129,
+          "height": 0.031
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796708729,
+          "height": 0.1
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796712329,
+          "height": 0.149
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796715929,
+          "height": 0.165
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796719529,
+          "height": 0.143
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796723129,
+          "height": 0.09
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796726729,
+          "height": 0.025
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796730329,
           "height": -0.034
         },
         {
           "state": "FALLING",
-          "timestamp": 1796733991,
+          "timestamp": 1796733929,
           "height": -0.071
         },
         {
           "state": "FALLING",
-          "timestamp": 1796737591,
+          "timestamp": 1796737529,
           "height": -0.081
         },
         {
           "state": "RISING",
-          "timestamp": 1796741191,
+          "timestamp": 1796741129,
           "height": -0.066
         },
         {
           "state": "RISING",
-          "timestamp": 1796744791,
-          "height": -0.029
+          "timestamp": 1796744729,
+          "height": -0.03
         },
         {
           "state": "RISING",
-          "timestamp": 1796748391,
-          "height": 0.02
+          "timestamp": 1796748329,
+          "height": 0.019
         },
         {
           "state": "RISING",
-          "timestamp": 1796751991,
-          "height": 0.07
+          "timestamp": 1796751929,
+          "height": 0.069
         },
         {
           "state": "RISING",
-          "timestamp": 1796755591,
+          "timestamp": 1796755529,
           "height": 0.105
         },
         {
           "state": "RISING",
-          "timestamp": 1796759191,
+          "timestamp": 1796759129,
           "height": 0.113
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796762729,
+          "height": 0.087
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796766329,
+          "height": 0.031
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796769929,
+          "height": -0.039
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796773529,
+          "height": -0.102
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796777129,
+          "height": -0.141
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796780729,
+          "height": -0.148
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796784329,
+          "height": -0.124
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796787929,
+          "height": -0.074
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796791529,
+          "height": -0.007
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796795129,
+          "height": 0.067
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796798729,
+          "height": 0.13
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796802329,
+          "height": 0.167
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796805929,
+          "height": 0.166
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796809529,
+          "height": 0.129
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796813129,
+          "height": 0.067
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796816729,
+          "height": 0.001
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796820329,
+          "height": -0.052
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796823929,
+          "height": -0.078
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796827529,
+          "height": -0.078
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796831129,
+          "height": -0.053
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796834729,
+          "height": -0.011
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796838329,
+          "height": 0.039
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796841929,
+          "height": 0.084
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796845529,
+          "height": 0.108
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796849129,
+          "height": 0.101
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796852729,
+          "height": 0.061
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796856329,
+          "height": -0.003
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796859929,
+          "height": -0.072
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796863529,
+          "height": -0.126
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796867129,
+          "height": -0.15
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796870729,
+          "height": -0.142
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796874329,
+          "height": -0.105
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796877929,
+          "height": -0.045
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796881529,
+          "height": 0.028
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796885129,
+          "height": 0.098
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796888729,
+          "height": 0.151
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796892329,
+          "height": 0.172
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796895929,
+          "height": 0.155
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796899529,
+          "height": 0.106
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796903129,
+          "height": 0.041
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796906729,
+          "height": -0.022
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796910329,
+          "height": -0.064
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796913929,
+          "height": -0.079
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796917529,
+          "height": -0.068
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796921129,
+          "height": -0.035
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796924729,
+          "height": 0.011
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796928329,
+          "height": 0.058
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796931929,
+          "height": 0.093
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796935529,
+          "height": 0.103
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796939129,
+          "height": 0.081
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796942729,
+          "height": 0.03
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796946329,
+          "height": -0.037
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796949929,
+          "height": -0.099
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796953529,
+          "height": -0.141
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796957129,
+          "height": -0.151
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796960729,
+          "height": -0.128
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796964329,
+          "height": -0.08
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796967929,
+          "height": -0.013
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796971529,
+          "height": 0.059
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796975129,
+          "height": 0.122
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796978729,
+          "height": 0.16
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796982329,
+          "height": 0.165
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796985929,
+          "height": 0.136
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796989529,
+          "height": 0.08
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796993129,
+          "height": 0.016
         }
       ],
       "copyright": "©2019 API Hood. Generated using AVISO+ Products.",
@@ -2006,66 +2001,11 @@
         "unit": "km"
       },
       "unit": "m",
-      "fetchedAt": 1796157994,
+      "fetchedAt": 1796391931,
       "extremes": [
         {
-          "state": "LOW",
-          "timestamp": 1796158219,
-          "height": -0.097
-        },
-        {
           "state": "HIGH",
-          "timestamp": 1796178465,
-          "height": 0.043
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796199092,
-          "height": -0.092
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796223425,
-          "height": 0.138
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796248430,
-          "height": -0.109
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796269546,
-          "height": 0.059
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796290263,
-          "height": -0.08
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796313360,
-          "height": 0.132
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796337826,
-          "height": -0.121
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796359815,
-          "height": 0.085
-        },
-        {
-          "state": "LOW",
-          "timestamp": 1796380783,
-          "height": -0.076
-        },
-        {
-          "state": "HIGH",
-          "timestamp": 1796402914,
+          "timestamp": 1796402913,
           "height": 0.129
         },
         {
@@ -2096,7 +2036,7 @@
         {
           "state": "HIGH",
           "timestamp": 1796538397,
-          "height": 0.137
+          "height": 0.136
         },
         {
           "state": "LOW",
@@ -2105,12 +2045,12 @@
         },
         {
           "state": "HIGH",
-          "timestamp": 1796581053,
+          "timestamp": 1796581052,
           "height": 0.124
         },
         {
           "state": "LOW",
-          "timestamp": 1796603382,
+          "timestamp": 1796603383,
           "height": -0.147
         },
         {
@@ -2125,7 +2065,7 @@
         },
         {
           "state": "HIGH",
-          "timestamp": 1796669759,
+          "timestamp": 1796669758,
           "height": 0.122
         },
         {
@@ -2142,848 +2082,903 @@
           "state": "LOW",
           "timestamp": 1796737125,
           "height": -0.083
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796758287,
+          "height": 0.12
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796779836,
+          "height": -0.155
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796804191,
+          "height": 0.174
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796825596,
+          "height": -0.083
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796846679,
+          "height": 0.115
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796868136,
+          "height": -0.157
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796892645,
+          "height": 0.174
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796914077,
+          "height": -0.081
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796934980,
+          "height": 0.108
+        },
+        {
+          "state": "LOW",
+          "timestamp": 1796956510,
+          "height": -0.156
+        },
+        {
+          "state": "HIGH",
+          "timestamp": 1796981124,
+          "height": 0.17
         }
       ],
       "heights": [
         {
           "state": "RISING",
-          "timestamp": 1796157993,
-          "height": -0.097
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796161593,
-          "height": -0.088
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796165193,
-          "height": -0.061
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796168793,
-          "height": -0.023
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796172393,
-          "height": 0.014
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796175993,
-          "height": 0.038
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796179593,
-          "height": 0.042
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796183193,
-          "height": 0.025
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796186793,
-          "height": -0.007
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796190393,
-          "height": -0.044
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796193993,
-          "height": -0.074
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796197593,
-          "height": -0.09
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796201193,
-          "height": -0.089
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796204793,
-          "height": -0.067
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796208393,
-          "height": -0.028
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796211993,
-          "height": 0.024
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796215593,
-          "height": 0.077
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796219193,
-          "height": 0.119
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796222793,
-          "height": 0.137
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796226393,
-          "height": 0.128
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796229993,
-          "height": 0.093
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796233593,
-          "height": 0.042
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796237193,
-          "height": -0.013
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796240793,
-          "height": -0.061
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796244393,
-          "height": -0.095
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796247993,
-          "height": -0.109
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796251593,
-          "height": -0.1
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796255193,
-          "height": -0.071
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796258793,
-          "height": -0.028
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796262393,
-          "height": 0.015
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796265993,
-          "height": 0.048
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796269593,
-          "height": 0.059
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796273193,
-          "height": 0.048
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796276793,
-          "height": 0.018
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796280393,
-          "height": -0.019
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796283993,
-          "height": -0.053
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796287593,
-          "height": -0.075
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796291193,
-          "height": -0.079
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796294793,
-          "height": -0.064
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796298393,
-          "height": -0.029
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796301993,
+          "timestamp": 1796391931,
           "height": 0.02
         },
         {
           "state": "RISING",
-          "timestamp": 1796305593,
+          "timestamp": 1796395531,
           "height": 0.072
         },
         {
           "state": "RISING",
-          "timestamp": 1796309193,
-          "height": 0.113
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796312793,
-          "height": 0.132
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796316393,
-          "height": 0.122
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796319993,
-          "height": 0.085
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796323593,
-          "height": 0.031
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796327193,
-          "height": -0.027
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796330793,
-          "height": -0.077
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796334393,
-          "height": -0.11
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796337993,
-          "height": -0.121
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796341593,
-          "height": -0.108
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796345193,
-          "height": -0.071
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796348793,
-          "height": -0.021
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796352393,
-          "height": 0.031
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796355993,
-          "height": 0.07
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796359593,
-          "height": 0.085
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796363193,
-          "height": 0.073
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796366793,
-          "height": 0.041
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796370393,
-          "height": -0.001
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796373993,
-          "height": -0.041
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796377593,
-          "height": -0.067
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796381193,
-          "height": -0.075
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796384793,
-          "height": -0.062
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796388393,
-          "height": -0.027
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796391993,
-          "height": 0.021
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796395593,
-          "height": 0.073
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796399193,
-          "height": 0.113
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796402793,
-          "height": 0.129
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796406393,
-          "height": 0.114
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796409993,
-          "height": 0.072
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796413593,
-          "height": 0.013
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796417193,
-          "height": -0.048
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796420793,
-          "height": -0.098
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796424393,
-          "height": -0.127
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796427993,
-          "height": -0.13
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796431593,
-          "height": -0.107
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796435193,
-          "height": -0.06
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796438793,
-          "height": -0.001
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796442393,
-          "height": 0.057
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796445993,
-          "height": 0.099
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796449593,
+          "timestamp": 1796399131,
           "height": 0.112
         },
         {
-          "state": "FALLING",
-          "timestamp": 1796453193,
-          "height": 0.095
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796456793,
-          "height": 0.055
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796460393,
-          "height": 0.005
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796463993,
-          "height": -0.039
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796467593,
-          "height": -0.068
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796471193,
-          "height": -0.076
-        },
-        {
           "state": "RISING",
-          "timestamp": 1796474793,
-          "height": -0.06
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796478393,
-          "height": -0.023
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796481993,
-          "height": 0.027
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796485593,
-          "height": 0.079
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796489193,
-          "height": 0.116
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796492793,
-          "height": 0.126
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796496393,
-          "height": 0.103
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796499993,
-          "height": 0.052
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796503593,
-          "height": -0.013
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796507193,
-          "height": -0.075
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796510793,
-          "height": -0.12
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796514393,
-          "height": -0.14
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796517993,
-          "height": -0.131
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796521593,
-          "height": -0.095
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796525193,
-          "height": -0.038
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796528793,
-          "height": 0.029
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796532393,
-          "height": 0.09
-        },
-        {
-          "state": "RISING",
-          "timestamp": 1796535993,
+          "timestamp": 1796402731,
           "height": 0.129
         },
         {
-          "state": "RISING",
-          "timestamp": 1796539593,
-          "height": 0.135
+          "state": "FALLING",
+          "timestamp": 1796406331,
+          "height": 0.115
         },
         {
           "state": "FALLING",
-          "timestamp": 1796543193,
-          "height": 0.107
+          "timestamp": 1796409931,
+          "height": 0.073
         },
         {
           "state": "FALLING",
-          "timestamp": 1796546793,
-          "height": 0.056
+          "timestamp": 1796413531,
+          "height": 0.014
         },
         {
           "state": "FALLING",
-          "timestamp": 1796550393,
-          "height": -0.0
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796553993,
+          "timestamp": 1796417131,
           "height": -0.047
         },
         {
           "state": "FALLING",
-          "timestamp": 1796557593,
-          "height": -0.074
+          "timestamp": 1796420731,
+          "height": -0.097
         },
         {
           "state": "FALLING",
-          "timestamp": 1796561193,
+          "timestamp": 1796424331,
+          "height": -0.127
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796427931,
+          "height": -0.13
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796431531,
+          "height": -0.107
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796435131,
+          "height": -0.061
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796438731,
+          "height": -0.002
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796442331,
+          "height": 0.056
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796445931,
+          "height": 0.098
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796449531,
+          "height": 0.112
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796453131,
+          "height": 0.096
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796456731,
+          "height": 0.056
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796460331,
+          "height": 0.006
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796463931,
+          "height": -0.039
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796467531,
+          "height": -0.068
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796471131,
           "height": -0.076
         },
         {
           "state": "RISING",
-          "timestamp": 1796564793,
+          "timestamp": 1796474731,
+          "height": -0.06
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796478331,
+          "height": -0.024
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796481931,
+          "height": 0.026
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796485531,
+          "height": 0.078
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796489131,
+          "height": 0.115
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796492731,
+          "height": 0.126
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796496331,
+          "height": 0.103
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796499931,
+          "height": 0.053
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796503531,
+          "height": -0.012
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796507131,
+          "height": -0.074
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796510731,
+          "height": -0.12
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796514331,
+          "height": -0.14
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796517931,
+          "height": -0.132
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796521531,
+          "height": -0.096
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796525131,
+          "height": -0.039
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796528731,
+          "height": 0.028
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796532331,
+          "height": 0.089
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796535931,
+          "height": 0.128
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796539531,
+          "height": 0.135
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796543131,
+          "height": 0.108
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796546731,
+          "height": 0.057
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796550331,
+          "height": 0.001
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796553931,
+          "height": -0.046
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796557531,
+          "height": -0.073
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796561131,
+          "height": -0.076
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796564731,
           "height": -0.055
         },
         {
           "state": "RISING",
-          "timestamp": 1796568393,
-          "height": -0.013
+          "timestamp": 1796568331,
+          "height": -0.014
         },
         {
           "state": "RISING",
-          "timestamp": 1796571993,
-          "height": 0.039
+          "timestamp": 1796571931,
+          "height": 0.038
         },
         {
           "state": "RISING",
-          "timestamp": 1796575593,
+          "timestamp": 1796575531,
           "height": 0.088
         },
         {
           "state": "RISING",
-          "timestamp": 1796579193,
+          "timestamp": 1796579131,
+          "height": 0.119
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796582731,
           "height": 0.12
         },
         {
           "state": "FALLING",
-          "timestamp": 1796582793,
-          "height": 0.12
+          "timestamp": 1796586331,
+          "height": 0.087
         },
         {
           "state": "FALLING",
-          "timestamp": 1796586393,
-          "height": 0.086
+          "timestamp": 1796589931,
+          "height": 0.027
         },
         {
           "state": "FALLING",
-          "timestamp": 1796589993,
-          "height": 0.026
+          "timestamp": 1796593531,
+          "height": -0.043
         },
         {
           "state": "FALLING",
-          "timestamp": 1796593593,
-          "height": -0.044
+          "timestamp": 1796597131,
+          "height": -0.102
         },
         {
           "state": "FALLING",
-          "timestamp": 1796597193,
-          "height": -0.103
-        },
-        {
-          "state": "FALLING",
-          "timestamp": 1796600793,
+          "timestamp": 1796600731,
           "height": -0.139
         },
         {
           "state": "FALLING",
-          "timestamp": 1796604393,
+          "timestamp": 1796604331,
           "height": -0.146
         },
         {
           "state": "RISING",
-          "timestamp": 1796607993,
+          "timestamp": 1796607931,
           "height": -0.123
         },
         {
           "state": "RISING",
-          "timestamp": 1796611593,
-          "height": -0.074
+          "timestamp": 1796611531,
+          "height": -0.075
         },
         {
           "state": "RISING",
-          "timestamp": 1796615193,
-          "height": -0.007
+          "timestamp": 1796615131,
+          "height": -0.008
         },
         {
           "state": "RISING",
-          "timestamp": 1796618793,
-          "height": 0.064
+          "timestamp": 1796618731,
+          "height": 0.063
         },
         {
           "state": "RISING",
-          "timestamp": 1796622393,
-          "height": 0.123
+          "timestamp": 1796622331,
+          "height": 0.122
         },
         {
           "state": "RISING",
-          "timestamp": 1796625993,
+          "timestamp": 1796625931,
           "height": 0.153
         },
         {
           "state": "FALLING",
-          "timestamp": 1796629593,
+          "timestamp": 1796629531,
           "height": 0.147
         },
         {
           "state": "FALLING",
-          "timestamp": 1796633193,
-          "height": 0.105
+          "timestamp": 1796633131,
+          "height": 0.106
         },
         {
           "state": "FALLING",
-          "timestamp": 1796636793,
-          "height": 0.045
+          "timestamp": 1796636731,
+          "height": 0.046
         },
         {
           "state": "FALLING",
-          "timestamp": 1796640393,
-          "height": -0.016
+          "timestamp": 1796640331,
+          "height": -0.015
         },
         {
           "state": "FALLING",
-          "timestamp": 1796643993,
-          "height": -0.06
+          "timestamp": 1796643931,
+          "height": -0.059
         },
         {
           "state": "FALLING",
-          "timestamp": 1796647593,
+          "timestamp": 1796647531,
           "height": -0.08
         },
         {
           "state": "RISING",
-          "timestamp": 1796651193,
+          "timestamp": 1796651131,
           "height": -0.074
         },
         {
           "state": "RISING",
-          "timestamp": 1796654793,
-          "height": -0.045
+          "timestamp": 1796654731,
+          "height": -0.046
         },
         {
           "state": "RISING",
-          "timestamp": 1796658393,
+          "timestamp": 1796658331,
           "height": 0.001
         },
         {
           "state": "RISING",
-          "timestamp": 1796661993,
-          "height": 0.055
+          "timestamp": 1796661931,
+          "height": 0.054
         },
         {
           "state": "RISING",
-          "timestamp": 1796665593,
-          "height": 0.1
+          "timestamp": 1796665531,
+          "height": 0.099
         },
         {
           "state": "RISING",
-          "timestamp": 1796669193,
+          "timestamp": 1796669131,
           "height": 0.122
         },
         {
           "state": "FALLING",
-          "timestamp": 1796672793,
-          "height": 0.109
+          "timestamp": 1796672731,
+          "height": 0.11
         },
         {
           "state": "FALLING",
-          "timestamp": 1796676393,
-          "height": 0.062
+          "timestamp": 1796676331,
+          "height": 0.063
         },
         {
           "state": "FALLING",
-          "timestamp": 1796679993,
-          "height": -0.006
+          "timestamp": 1796679931,
+          "height": -0.005
         },
         {
           "state": "FALLING",
-          "timestamp": 1796683593,
-          "height": -0.076
+          "timestamp": 1796683531,
+          "height": -0.075
         },
         {
           "state": "FALLING",
-          "timestamp": 1796687193,
-          "height": -0.128
+          "timestamp": 1796687131,
+          "height": -0.127
         },
         {
           "state": "FALLING",
-          "timestamp": 1796690793,
+          "timestamp": 1796690731,
           "height": -0.151
         },
         {
           "state": "RISING",
-          "timestamp": 1796694393,
-          "height": -0.142
+          "timestamp": 1796694331,
+          "height": -0.143
         },
         {
           "state": "RISING",
-          "timestamp": 1796697993,
+          "timestamp": 1796697931,
           "height": -0.105
         },
         {
           "state": "RISING",
-          "timestamp": 1796701593,
-          "height": -0.044
+          "timestamp": 1796701531,
+          "height": -0.045
         },
         {
           "state": "RISING",
-          "timestamp": 1796705193,
-          "height": 0.029
+          "timestamp": 1796705131,
+          "height": 0.028
         },
         {
           "state": "RISING",
-          "timestamp": 1796708793,
-          "height": 0.1
+          "timestamp": 1796708731,
+          "height": 0.099
         },
         {
           "state": "RISING",
-          "timestamp": 1796712393,
-          "height": 0.151
+          "timestamp": 1796712331,
+          "height": 0.15
         },
         {
           "state": "RISING",
-          "timestamp": 1796715993,
+          "timestamp": 1796715931,
           "height": 0.168
         },
         {
           "state": "FALLING",
-          "timestamp": 1796719593,
-          "height": 0.145
+          "timestamp": 1796719531,
+          "height": 0.146
         },
         {
           "state": "FALLING",
-          "timestamp": 1796723193,
-          "height": 0.091
+          "timestamp": 1796723131,
+          "height": 0.092
         },
         {
           "state": "FALLING",
-          "timestamp": 1796726793,
-          "height": 0.024
+          "timestamp": 1796726731,
+          "height": 0.025
         },
         {
           "state": "FALLING",
-          "timestamp": 1796730393,
-          "height": -0.035
+          "timestamp": 1796730331,
+          "height": -0.034
         },
         {
           "state": "FALLING",
-          "timestamp": 1796733993,
+          "timestamp": 1796733931,
           "height": -0.072
         },
         {
           "state": "FALLING",
-          "timestamp": 1796737593,
+          "timestamp": 1796737531,
           "height": -0.082
         },
         {
           "state": "RISING",
-          "timestamp": 1796741193,
+          "timestamp": 1796741131,
           "height": -0.067
         },
         {
           "state": "RISING",
-          "timestamp": 1796744793,
+          "timestamp": 1796744731,
           "height": -0.03
         },
         {
           "state": "RISING",
-          "timestamp": 1796748393,
-          "height": 0.021
+          "timestamp": 1796748331,
+          "height": 0.02
         },
         {
           "state": "RISING",
-          "timestamp": 1796751993,
+          "timestamp": 1796751931,
           "height": 0.072
         },
         {
           "state": "RISING",
-          "timestamp": 1796755593,
-          "height": 0.11
+          "timestamp": 1796755531,
+          "height": 0.109
         },
         {
           "state": "RISING",
-          "timestamp": 1796759193,
+          "timestamp": 1796759131,
           "height": 0.118
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796762731,
+          "height": 0.092
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796766331,
+          "height": 0.033
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796769931,
+          "height": -0.039
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796773531,
+          "height": -0.105
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796777131,
+          "height": -0.145
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796780731,
+          "height": -0.154
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796784331,
+          "height": -0.13
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796787931,
+          "height": -0.08
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796791531,
+          "height": -0.011
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796795131,
+          "height": 0.064
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796798731,
+          "height": 0.129
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796802331,
+          "height": 0.168
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796805931,
+          "height": 0.169
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796809531,
+          "height": 0.131
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796813131,
+          "height": 0.068
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796816731,
+          "height": 0.0
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796820331,
+          "height": -0.053
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796823931,
+          "height": -0.08
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796827531,
+          "height": -0.079
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796831131,
+          "height": -0.054
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796834731,
+          "height": -0.01
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796838331,
+          "height": 0.041
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796841931,
+          "height": 0.087
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796845531,
+          "height": 0.113
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796849131,
+          "height": 0.107
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796852731,
+          "height": 0.065
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796856331,
+          "height": -0.001
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796859931,
+          "height": -0.073
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796863531,
+          "height": -0.129
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796867131,
+          "height": -0.155
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796870731,
+          "height": -0.148
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796874331,
+          "height": -0.111
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796877931,
+          "height": -0.05
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796881531,
+          "height": 0.024
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796885131,
+          "height": 0.096
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796888731,
+          "height": 0.151
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796892331,
+          "height": 0.174
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796895931,
+          "height": 0.158
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796899531,
+          "height": 0.108
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796903131,
+          "height": 0.041
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796906731,
+          "height": -0.022
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796910331,
+          "height": -0.065
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796913931,
+          "height": -0.081
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796917531,
+          "height": -0.069
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796921131,
+          "height": -0.035
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796924731,
+          "height": 0.011
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796928331,
+          "height": 0.06
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796931931,
+          "height": 0.097
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796935531,
+          "height": 0.108
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796939131,
+          "height": 0.085
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796942731,
+          "height": 0.033
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796946331,
+          "height": -0.036
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796949931,
+          "height": -0.101
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796953531,
+          "height": -0.145
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796957131,
+          "height": -0.156
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796960731,
+          "height": -0.134
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796964331,
+          "height": -0.085
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796967931,
+          "height": -0.018
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796971531,
+          "height": 0.056
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796975131,
+          "height": 0.121
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796978731,
+          "height": 0.162
+        },
+        {
+          "state": "RISING",
+          "timestamp": 1796982331,
+          "height": 0.168
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796985931,
+          "height": 0.138
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796989531,
+          "height": 0.082
+        },
+        {
+          "state": "FALLING",
+          "timestamp": 1796993131,
+          "height": 0.016
         }
       ],
       "copyright": "©2019 API Hood. Generated using AVISO+ Products.",
